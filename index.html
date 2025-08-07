@@ -1,0 +1,35 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1.0">
+    <title>Rock-Paper-Scissor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title">Rock-Paper-Scissor</div>
+        <div class="scoreboard">
+            <div class="score" id="player-score">Player: 0</div>
+            <div class="score" id="computer-score">Computer: 0</div>
+        </div>
+        <div class="computer-choice" id="computer-choice">Computer choice:</div>
+        <div class="choices">
+            <button class="choice" data-choice="rock">Rock</button>
+            <button class="choice" data-choice="paper">Paper</button>
+            <button class="choice" data-choice="scissor">Scissor</button>
+
+         </div>
+
+         <div class="result" id="result">Make your move !</div>
+         <button class="reset" id="reset">Reset Scores</button>
+
+    </div>
+
+    <div id="notification" class="notification hidden"></div>
+    <div id="round-indicator" class="round-indicator hidden"></div>
+    <script src="script.js"></script>
+</body>
+
+
+</html>
